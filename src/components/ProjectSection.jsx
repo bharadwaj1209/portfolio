@@ -30,7 +30,7 @@ const projectsData = [
     description:
       "AI-powered job recommender that analyzes your resume (PDF) using Groq/OpenAI and suggests relevant job listings from LinkedIn & Naukri. Built with Streamlit.",
     image: "/Resume.jpg",
-    url: "https://github.com/AmbyHasan/InterviewX-v1.git",
+    url: "https://github.com/bharadwaj1209/ai-job-recommender",
   },
   {
     id: 4,
